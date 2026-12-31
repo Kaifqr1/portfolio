@@ -199,3 +199,48 @@
 @media(prefers-reduced-motion:reduce){
   .cinema-world,.exploded-plane{transition:none!important;animation:none!important}
 }
+
+/* Framing and spacing correction: keep every exploded layer inside the viewport. */
+*,*::before,*::after{box-sizing:border-box}
+.editorial-site{width:100%;max-width:100%;overflow-x:clip}
+.editorial-site main{width:100%;max-width:100%;padding:0 0 clamp(20px,3vw,42px)}
+.editorial-site main>section:not(.editorial-hero){
+  box-sizing:border-box;
+  width:calc(100% - clamp(32px,6vw,104px));
+  max-width:1680px;
+  margin:clamp(18px,2.4vw,34px) auto;
+  padding-left:clamp(24px,5.2vw,88px)!important;
+  padding-right:clamp(24px,5.2vw,88px)!important;
+}
+.editorial-site main>section:not(.editorial-hero)::before{inset:8px -8px -8px 8px}
+.editorial-site main>section:not(.editorial-hero)::after{left:7%;right:7%;bottom:-15px;height:14px}
+.editorial-site main>section:not(.editorial-hero) .section-intro{max-width:760px}
+.editorial-site main>section:not(.editorial-hero) .section-title-row,
+.editorial-site main>section:not(.editorial-hero) .section-kicker{max-width:100%}
+.editorial-site main>section:not(.editorial-hero) .about-grid,
+.editorial-site main>section:not(.editorial-hero) .case-grid,
+.editorial-site main>section:not(.editorial-hero) .lab-grid,
+.editorial-site main>section:not(.editorial-hero) .project-stack{width:100%;max-width:1480px;margin-left:auto;margin-right:auto}
+.editorial-site main>section:not(.editorial-hero) .project-card{min-width:0}
+.editorial-site main>section:not(.editorial-hero) .project-info{min-width:0;overflow-wrap:anywhere}
+.editorial-site main>section:not(.editorial-hero) .project-info h3{overflow-wrap:anywhere}
+@media(max-width:800px){
+  .editorial-site main{padding-bottom:18px}
+  .editorial-site main>section:not(.editorial-hero){
+    width:calc(100% - 24px);
+    margin:14px auto;
+    padding-left:18px!important;
+    padding-right:18px!important;
+    border-radius:2px;
+  }
+  .editorial-site main>section:not(.editorial-hero) .about-grid,
+  .editorial-site main>section:not(.editorial-hero) .case-grid,
+  .editorial-site main>section:not(.editorial-hero) .lab-grid,
+  .editorial-site main>section:not(.editorial-hero) .project-stack{max-width:100%}
+}
+@media(max-width:420px){
+  .editorial-site main>section:not(.editorial-hero){width:calc(100% - 18px);padding-left:14px!important;padding-right:14px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .editorial-site main>section:not(.editorial-hero){transform:none!important}
+}
