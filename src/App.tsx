@@ -17,6 +17,8 @@ const services = [
   ['04', 'Bug Reporting', 'Clear reproduction steps, expected vs actual results, severity and evidence developers can act on.'],
   ['05', 'Core Java', 'Core Java fundamentals for test automation, object-oriented programming and problem solving.'],
   ['06', 'Selenium', 'Practical browser automation skills focused on stable, maintainable test flows.'],
+  ['07', 'Data Annotation', 'Careful annotation of image, video and robotics-related data using project-specific instructions and labeling standards.'],
+  ['08', 'Annotation Reviews', 'Quality review of annotated data for accuracy, consistency, completeness and alignment with project guidelines.'],
 ];
 
 const projects = [
