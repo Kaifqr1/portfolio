@@ -153,7 +153,7 @@ export default function App() {
       <div className="nav-status">QA & ROBOTICS <b>/</b> MUMBAI</div>
       <button className="menu-button magnetic" onClick={() => setMenuOpen(v => !v)} aria-label="Open navigation">{menuOpen ? <X /> : <Menu />}</button>
     </header>
-    {menuOpen && <div className="menu-panel">{['home', 'services', 'about', 'experience', 'projects', 'case-studies', 'exploded-view', 'qa-lab', 'contact'].map((id, i) => <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)}><span>0{i + 1}</span>{id.toUpperCase()}<ArrowUpRight /></a>)}</div>}
+    {menuOpen && <div className="menu-panel">{['home', 'services', 'about', 'experience', 'projects', 'case-studies', 'qa-lab', 'contact'].map((id, i) => <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)}><span>0{i + 1}</span>{id.toUpperCase()}<ArrowUpRight /></a>)}</div>}
 
     <main>
       <section id="home" ref={heroRef} className="editorial-hero">
@@ -211,23 +211,6 @@ export default function App() {
       </section>
 
       <section id="case-studies" className="case-section"><div className="case-copy" data-reveal><div className="section-kicker">HOW I THINK / HOW I TEST</div><h2>QUALITY IS<br /><em>NOT</em> A FINAL STEP.</h2><p>I look at a product as a system of user journeys. Understand the requirement, explore the edges, validate the API where useful, document the defect clearly and verify the fix.</p><a className="magnetic" href="#qa-lab">SEE QA LAB <ArrowUpRight /></a></div><div className="case-grid" data-reveal><div><span>01</span><strong>UNDERSTAND</strong><p>Requirements, acceptance criteria and risk.</p></div><div><span>02</span><strong>EXPLORE</strong><p>Happy paths, edge cases and unexpected behaviour.</p></div><div><span>03</span><strong>REPORT</strong><p>Evidence, reproduction steps and impact.</p></div><div><span>04</span><strong>VERIFY</strong><p>Retest the fix and protect it with regression thinking.</p></div></div></section>
-
-      <section id="exploded-view" className="exploded-section dark-section">
-        <div className="section-kicker" data-reveal>THE METHOD / DISASSEMBLED</div>
-        <div className="section-title-row" data-reveal><h2>EXPLODED VIEW</h2><span>04</span></div>
-        <p className="section-intro" data-reveal>QUALITY IS BUILT IN LAYERS. EACH STAGE HAS A PURPOSE, AND EVERY LAYER CONNECTS TO THE NEXT.</p>
-        <div className="exploded-layout">
-          <div className="exploded-stage" data-reveal aria-label="Exploded view of the quality assurance workflow">
-            <div className="exploded-plane plane-release"><span>05 / OUTCOME</span><strong>RELIABLE RELEASE</strong><i>Verified behaviour</i></div>
-            <div className="exploded-plane plane-review"><span>04 / REVIEW</span><strong>QUALITY CHECK</strong><i>Evidence and consistency</i></div>
-            <div className="exploded-plane plane-test"><span>03 / TEST</span><strong>VALIDATION</strong><i>Cases and edge conditions</i></div>
-            <div className="exploded-plane plane-plan"><span>02 / PLAN</span><strong>TEST DESIGN</strong><i>Coverage and risk</i></div>
-            <div className="exploded-plane plane-input"><span>01 / INPUT</span><strong>REQUIREMENTS</strong><i>Expected user behaviour</i></div>
-            <div className="exploded-axis" />
-          </div>
-          <div className="exploded-caption" data-reveal><span>01 — 05</span><h3>EVERY LAYER<br /><em>MATTERS.</em></h3><p>From understanding the requirement to reviewing the final result, I approach quality as a connected process rather than a last-minute checkpoint.</p></div>
-        </div>
-      </section>
 
       <section id="qa-lab" className="dark-section lab-section">
         <div className="section-kicker" data-reveal>TESTING, MADE VISIBLE</div><div className="section-title-row" data-reveal><h2>QA LAB</h2><span>02</span></div>
