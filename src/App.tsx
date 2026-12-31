@@ -145,10 +145,10 @@ export default function App() {
     <div className="page-progress" />
     <header className="editorial-nav">
       <a href="#home" className="brand-mark magnetic">MKQ<span>®</span></a>
-      <div className="nav-status">QA ENGINEER <b>/</b> MUMBAI</div>
+      <div className="nav-status">QA & ROBOTICS <b>/</b> MUMBAI</div>
       <button className="menu-button magnetic" onClick={() => setMenuOpen(v => !v)} aria-label="Open navigation">{menuOpen ? <X /> : <Menu />}</button>
     </header>
-    {menuOpen && <div className="menu-panel">{['home', 'services', 'about', 'projects', 'case-studies', 'qa-lab', 'contact'].map((id, i) => <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)}><span>0{i + 1}</span>{id.toUpperCase()}<ArrowUpRight /></a>)}</div>}
+    {menuOpen && <div className="menu-panel">{['home', 'services', 'about', 'experience', 'projects', 'case-studies', 'qa-lab', 'contact'].map((id, i) => <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)}><span>0{i + 1}</span>{id.toUpperCase()}<ArrowUpRight /></a>)}</div>}
 
     <main>
       <section id="home" ref={heroRef} className="editorial-hero">
@@ -179,6 +179,16 @@ export default function App() {
         <div className="section-title-row" data-reveal><h2>ABOUT</h2><span>01</span></div>
         <div className="about-grid"><div className="about-portrait" data-reveal><div className="portrait-grid" /><div className="portrait-orbit" /><strong>MKQ</strong><span>QA / 2026</span></div>
           <div className="about-text" data-reveal><p className="lead">PASSIONATE ABOUT CLEANER DIGITAL EXPERIENCES. I BUILD, BREAK AND VALIDATE FLOWS FROM PROTOTYPE TO PRODUCTION.</p><p>I'm a B.Sc. IT graduate focused on QA engineering, manual testing, API validation and practical automation. I like understanding how a product works, then asking the questions that expose where it might fail.</p><p>My workflow combines exploratory thinking with structured test cases, reproducible bug reports and continuous learning around Selenium automation.</p><ul><li>↳ Web application testing</li><li>↳ API & integration validation</li><li>↳ Regression & exploratory testing</li><li>↳ Git / GitHub workflows</li></ul></div>
+        </div>
+      </section>
+
+      <section id="experience" className="case-section">
+        <div className="case-copy" data-reveal><div className="section-kicker">PROFESSIONAL EXPERIENCE / CURRENT ROLE</div><h2>WORKING<br /><em>WITH</em> DATA.</h2><p>Contributing to robotics-focused data quality through structured annotation and review, with attention to project guidelines, consistency and accurate outcomes.</p></div>
+        <div className="case-grid" data-reveal>
+          <div><span>01</span><strong>AUTONEX</strong><p>Robotics Annotator & Reviewer</p></div>
+          <div><span>02</span><strong>ANNOTATION</strong><p>Annotate robotics-related data in line with project instructions.</p></div>
+          <div><span>03</span><strong>QUALITY REVIEW</strong><p>Review annotation work for accuracy, consistency and guideline alignment.</p></div>
+          <div><span>04</span><strong>QUALITY MINDSET</strong><p>Apply careful observation and structured review to support reliable datasets.</p></div>
         </div>
       </section>
 
